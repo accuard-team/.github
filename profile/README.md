@@ -1,4 +1,4 @@
-# Drawlet
+# Accuard
 
 **A firewall between AI agents and their wallets, built for Robinhood Chain.**
 
@@ -6,7 +6,7 @@ AI agents now hold wallets and trade on their own. They also read text written b
 replies, token metadata, READMEs, tool output. One instruction hidden in that text, in Morse
 code, Base64 or invisible Unicode, can be enough to drain the wallet.
 
-Drawlet checks every transaction before the agent's key signs it:
+Accuard checks every transaction before the agent's key signs it:
 
 - **Where did this address come from?** Recipients and amounts are traced back to their source.
   Anything that arrived in untrusted text needs a human.
@@ -25,5 +25,5 @@ injection scanner are built and tested. Not yet ready to protect real funds.
 
 ## Security
 
-Found a vulnerability in anything Drawlet publishes? Please report it privately. See our
-[security policy](https://github.com/drawlet-team/.github/blob/main/SECURITY.md).
+Found a vulnerability in anything Accuard publishes? Please report it privately. See our
+[security policy](https://github.com/accuard/.github/blob/main/SECURITY.md).

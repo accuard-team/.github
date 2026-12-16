@@ -1,6 +1,6 @@
 # Security policy
 
-Drawlet is security software: a firewall that decides whether an AI agent's transaction may be
+Accuard is security software: a firewall that decides whether an AI agent's transaction may be
 signed. A flaw in it can cost its users money, so we take every report seriously.
 
 ## Reporting a vulnerability
@@ -13,7 +13,7 @@ Report it privately through GitHub:
 2. Go to the **Security** tab and choose **Report a vulnerability**.
 
 If that button is not shown (for example, the repository is private), report through this
-repository instead: [drawlet-team/.github → Report a vulnerability](https://github.com/drawlet-team/.github/security/advisories/new).
+repository instead: [accuard/.github → Report a vulnerability](https://github.com/accuard/.github/security/advisories/new).
 
 Please include:
 
@@ -41,7 +41,7 @@ We will not take legal action against research done in good faith under this pol
 - Any way for an agent or untrusted input to **lower** a verdict, weaken a policy, or approve
   its own request.
 - Tampering with the audit log that `verifyLog()` does not detect.
-- Smart contracts published by Drawlet, once they are released.
+- Smart contracts published by Accuard, once they are released.
 - Secrets or credentials accidentally exposed in our repositories.
 
 ## Out of scope
@@ -51,7 +51,7 @@ We will not take legal action against research done in good faith under this pol
   that leads to an allowed malicious transaction is in scope.
 - Findings that need a compromised owner device or owner keys.
 - Denial of service by flooding a local, self-hosted instance.
-- Third-party libraries, unless Drawlet uses them in an unsafe way. Report those upstream.
+- Third-party libraries, unless Accuard uses them in an unsafe way. Report those upstream.
 
 ## Rules for testing
 
