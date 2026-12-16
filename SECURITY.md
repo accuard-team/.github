@@ -13,7 +13,7 @@ Report it privately through GitHub:
 2. Go to the **Security** tab and choose **Report a vulnerability**.
 
 If that button is not shown (for example, the repository is private), report through this
-repository instead: [accuard/.github → Report a vulnerability](https://github.com/accuard/.github/security/advisories/new).
+repository instead: [accuard-team/.github → Report a vulnerability](https://github.com/accuard-team/.github/security/advisories/new).
 
 Please include:
 

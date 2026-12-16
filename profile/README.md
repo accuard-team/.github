@@ -26,4 +26,4 @@ injection scanner are built and tested. Not yet ready to protect real funds.
 ## Security
 
 Found a vulnerability in anything Accuard publishes? Please report it privately. See our
-[security policy](https://github.com/accuard/.github/blob/main/SECURITY.md).
+[security policy](https://github.com/accuard-team/.github/blob/main/SECURITY.md).
