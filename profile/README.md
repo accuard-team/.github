@@ -1,6 +1,16 @@
+<div align="center">
+
+<img src="https://avatars.githubusercontent.com/u/369384241?s=240&v=4" width="96" height="96" alt="Accuard logo" />
+
 # Accuard
 
-**A firewall between AI agents and their wallets, built for Robinhood Chain.**
+**A firewall between an AI agent and its wallet, built for Robinhood Chain.**
+
+[Website](https://accuard.sh) · [Docs](https://accuard.sh/docs) · [App](https://app.accuard.sh) · [npm](https://www.npmjs.com/package/@accuard/sdk) · [PyPI](https://pypi.org/project/accuard/)
+
+</div>
+
+---
 
 AI agents now hold wallets and trade on their own. They also read text written by strangers:
 replies, token metadata, READMEs, tool output. One instruction hidden in that text, in Morse
@@ -9,7 +19,7 @@ code, Base64 or invisible Unicode, can be enough to drain the wallet.
 Accuard checks every transaction before the agent's key signs it:
 
 - **Where did this address come from?** Recipients and amounts are traced back to their source.
-  Anything that arrived in untrusted text needs a human.
+  An address that arrived in untrusted text needs a human.
 - **What will this transaction really do?** It runs first on a private fork of the chain, and
   the result is compared with what the agent said it was doing.
 - **What is hidden in what the agent read?** Text is decoded before it is scanned, and the
@@ -18,10 +28,42 @@ Accuard checks every transaction before the agent's key signs it:
 The answer is always one of three: **allow**, **ask the owner**, or **block**, with the reasons
 in plain words.
 
+## Get started
+
+```bash
+npm install @accuard/sdk viem      # the firewall in your agent
+npx -y @accuard/mcp --version      # MCP server for Claude Code, Codex and Cursor
+pip install accuard                # Python client and the `accuard` command
+```
+
+Full guides are at [accuard.sh/docs](https://accuard.sh/docs).
+
+## Repositories
+
+| Repository                                                                           | What it is                                                                                   |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
+| [**accuard**](https://github.com/accuard-team/accuard)                               | The firewall: policy engine, provenance, simulator, scanner, SDK, HTTP API and MCP server    |
+| [**accuard-contracts**](https://github.com/accuard-team/accuard-contracts)           | The on-chain guard: a Safe module with caps, a delay queue, lockdown levels and co-signature |
+| [**accuard-threat-network**](https://github.com/accuard-team/accuard-threat-network) | The threat feed: signed threat records, reproducible proofs, an offline filter and honeypots |
+| [**accuard-bench**](https://github.com/accuard-team/accuard-bench)                   | An open benchmark for AI-agent wallet security that any firewall can be tested with          |
+| [**accuard-diel-cloud**](https://github.com/accuard-team/accuard-diel-cloud)         | A Diel Cloud skill pack: pay on Robinhood Chain without giving the run your wallet           |
+
+## Token
+
+|                   |                                                                                                                                        |
+| ----------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| **Ticker**        | `ACRD`                                                                                                                                 |
+| **Name**          | Accuard                                                                                                                                |
+| **Chain**         | Robinhood Chain (chain ID 4663)                                                                                                        |
+| **Contract (CA)** | [`0x11a467d7e1a7d101ad25e42ca92239dc1878d01a`](https://robinhoodchain.blockscout.com/token/0x11a467d7e1a7d101ad25e42ca92239dc1878d01a) |
+
+This is the only official ACRD contract address. Check it character by character before you
+trade. Tokens with a similar name or ticker at any other address are not ours.
+
 ## Status
 
-Early development. The policy engine, provenance tracking, transaction simulation and the
-injection scanner are built and tested. Not yet ready to protect real funds.
+Pre-release. The firewall packages are published on npm and PyPI, and the contracts are written
+and tested but not audited. Do not protect real funds with Accuard yet.
 
 ## Security
 
