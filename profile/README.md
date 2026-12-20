@@ -74,6 +74,25 @@ What runs on mainnet (chain ID 4663) today. None of it has been audited.
 This is the only official ACRD contract address. Check it character by character before you
 trade. Tokens with a similar name or ticker at any other address are not ours.
 
+### What the token does
+
+A wallet that holds **10,000 ACRD or more** is a holder. Nothing is paid, staked or locked: each
+service reads the wallet's balance from the chain and compares it with the minimum.
+
+| A holder gets                                                                                       | Where                                                        |
+| --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
+| The live threat feed: each signed snapshot as it is published. Everyone else gets it 24 hours later | `feed.accuard.sh`, with a key from the app's Holders page    |
+| Higher limits in the app, the audit-log export, policy templates and beta packs of new rules        | [app.accuard.sh/holders](https://app.accuard.sh/holders)     |
+| A dashboard of what your agents' firewalls allowed, blocked and held                                | [app.accuard.sh/dashboard](https://app.accuard.sh/dashboard) |
+
+Holding ACRD never changes a verdict. The firewall is open source and free, and nothing in the
+npm packages is gated by the token: it is used only by services Accuard runs.
+
+You do not have to take this on trust. [accuard.sh/token](https://accuard.sh/token) lists each
+claim with the place to check it, and the checks themselves are open source: the feed's in
+[accuard-threat-network](https://github.com/accuard-team/accuard-threat-network#the-feed-accuard-runs-feedaccuardsh-and-acrd),
+the app's in [accuard](https://github.com/accuard-team/accuard#the-acrd-token).
+
 ## Status
 
 Pre-release. The firewall packages are published on npm and PyPI. The contracts are deployed to
