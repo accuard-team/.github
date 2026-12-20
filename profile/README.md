@@ -88,6 +88,11 @@ service reads the wallet's balance from the chain and compares it with the minim
 Holding ACRD never changes a verdict. The firewall is open source and free, and nothing in the
 npm packages is gated by the token: it is used only by services Accuard runs.
 
+The token is also read on chain: `AccuardAgentRegistry` at
+[`0x7D349B89687c6C7e383122f7f2557350cD9bC0F9`](https://robinhoodchain.blockscout.com/address/0x7D349B89687c6C7e383122f7f2557350cD9bC0F9)
+is a public list of agents that only a wallet holding 10,000 ACRD can write to. It holds no tokens
+and has no owner. It is not audited.
+
 You do not have to take this on trust. [accuard.sh/token](https://accuard.sh/token) lists each
 claim with the place to check it, and the checks themselves are open source: the feed's in
 [accuard-threat-network](https://github.com/accuard-team/accuard-threat-network#the-feed-accuard-runs-feedaccuardsh-and-acrd),
