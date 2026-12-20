@@ -81,7 +81,7 @@ service reads the wallet's balance from the chain and compares it with the minim
 
 | A holder gets                                                                                       | Where                                                        |
 | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| The live threat feed: each signed snapshot as it is published. Everyone else gets it 24 hours later | `feed.accuard.sh`, with a key from the app's Holders page    |
+| The live threat feed: each signed snapshot as it is published. Everyone else gets it one hour later | `feed.accuard.sh`, with a key from the app's Holders page    |
 | Higher limits in the app, the audit-log export, policy templates and beta packs of new rules        | [app.accuard.sh/holders](https://app.accuard.sh/holders)     |
 | A dashboard of what your agents' firewalls allowed, blocked and held                                | [app.accuard.sh/dashboard](https://app.accuard.sh/dashboard) |
 
