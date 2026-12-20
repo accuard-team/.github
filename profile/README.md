@@ -40,13 +40,27 @@ Full guides are at [accuard.sh/docs](https://accuard.sh/docs).
 
 ## Repositories
 
-| Repository                                                                           | What it is                                                                                   |
-| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------- |
-| [**accuard**](https://github.com/accuard-team/accuard)                               | The firewall: policy engine, provenance, simulator, scanner, SDK, HTTP API and MCP server    |
-| [**accuard-contracts**](https://github.com/accuard-team/accuard-contracts)           | The on-chain guard: a Safe module with caps, a delay queue, lockdown levels and co-signature |
-| [**accuard-threat-network**](https://github.com/accuard-team/accuard-threat-network) | The threat feed: signed threat records, reproducible proofs, an offline filter and honeypots |
-| [**accuard-bench**](https://github.com/accuard-team/accuard-bench)                   | An open benchmark for AI-agent wallet security that any firewall can be tested with          |
-| [**accuard-diel-cloud**](https://github.com/accuard-team/accuard-diel-cloud)         | A Diel Cloud skill pack: pay on Robinhood Chain without giving the run your wallet           |
+| Repository                                                                           | What it is                                                                                    |
+| ------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| [**accuard**](https://github.com/accuard-team/accuard)                               | The firewall: policy engine, provenance, simulator, scanner, SDK, HTTP API and MCP server     |
+| [**accuard-registry**](https://github.com/accuard-team/accuard-registry)             | New. Verified contracts on Robinhood Chain that a firewall can recognise; projects apply here |
+| [**accuard-contracts**](https://github.com/accuard-team/accuard-contracts)           | The on-chain guard: a Safe module with caps, a delay queue, lockdown levels and co-signature  |
+| [**accuard-threat-network**](https://github.com/accuard-team/accuard-threat-network) | The threat feed: signed threat records, reproducible proofs, an offline filter and honeypots  |
+| [**accuard-bench**](https://github.com/accuard-team/accuard-bench)                   | An open benchmark for AI-agent wallet security that any firewall can be tested with           |
+| [**accuard-diel-cloud**](https://github.com/accuard-team/accuard-diel-cloud)         | A Diel Cloud skill pack: pay on Robinhood Chain without giving the run your wallet            |
+
+## On Robinhood Chain mainnet
+
+What runs on mainnet (chain ID 4663) today. None of it has been audited.
+
+| What                 | State                                                                                                                                                                                                     |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **On-chain guard**   | The Safe module, its factory, the lockdown registry and both enforcers were deployed on 18 December 2026. Addresses are in [accuard-contracts](https://github.com/accuard-team/accuard-contracts#readme). |
+| **Project registry** | [accuard-registry](https://github.com/accuard-team/accuard-registry) lists mainnet contracts whose projects proved they own them. A listing says who a contract is, not that it is safe.                  |
+| **Threat feed**      | Signed snapshots of known-bad addresses are served from `feed.accuard.sh`.                                                                                                                                |
+| **App**              | [app.accuard.sh](https://app.accuard.sh) is a dry run in the browser: scan text, check a transaction, approve. It now simulates on a private fork of mainnet. It never signs or sends.                    |
+| **Holder dashboard** | A wallet that holds ACRD sees its agents' firewall decisions at [app.accuard.sh/dashboard](https://app.accuard.sh/dashboard).                                                                             |
+| **RPC**              | The public RPC limits how often it may be asked. The firewall can be given several RPCs and tries them in order (in the repository, not in a release yet).                                                |
 
 ## Token
 
@@ -62,8 +76,8 @@ trade. Tokens with a similar name or ticker at any other address are not ours.
 
 ## Status
 
-Pre-release. The firewall packages are published on npm and PyPI, and the contracts are written
-and tested but not audited. Do not protect real funds with Accuard yet.
+Pre-release. The firewall packages are published on npm and PyPI. The contracts are deployed to
+Robinhood Chain mainnet and tested, but not audited. Do not protect real funds with Accuard yet.
 
 ## Security
 
